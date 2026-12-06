@@ -1,0 +1,35 @@
+{
+  "producto": "KatawaShoujo3DSPort",
+  "compania": "Cratobeta",
+  "titulo": "KatawaShoujo3DS",
+  "nombre_largo_l1": "KatawaShoujo3DS",
+  "nombre_largo_l2": "Katawa Shoujo",
+  "nombre_corto": "KS3DS",
+  "publisher": "Cratobeta",
+  "titulo_interno": "KS3DS",
+  "codigo_compania": "00",
+  "codigo_producto": "CTR-P-KS3D",
+  "version": [1, 0, 0],
+  "version_visible": "1.0.0",
+  "texto_version_menu": "Demo v1.0.0",
+  "perfiles": {
+    "OLD": {
+      "unique_id": "AF53A",
+      "memoria_old_mib": 64,
+      "memoria_new_mib": 64,
+      "modo_new": "Legacy",
+      "cpu_new_mhz": 268,
+      "l2": false,
+      "archivo": "KatawaShoujo3DS_OLD.cia"
+    },
+    "OLD_NEW": {
+      "unique_id": "AF53A",
+      "memoria_old_mib": 64,
+      "memoria_new_mib": 124,
+      "modo_new": "124MB",
+      "cpu_new_mhz": 804,
+      "l2": true,
+      "archivo": "KatawaShoujo3DS_OLD_NEW.cia"
+    }
+  }
+}

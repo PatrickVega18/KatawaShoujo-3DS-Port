@@ -1,0 +1,151 @@
+BasicInfo:
+  Title: "@TITULO_INTERNO@"
+  CompanyCode: "@CODIGO_COMPANIA@"
+  ProductCode: "@CODIGO_PRODUCTO@"
+  Logo: Homebrew
+
+TitleInfo:
+  Category: Application
+  UniqueId: 0x@UNIQUE_ID@
+
+Option:
+  UseOnSD: true
+  FreeProductCode: true
+  EnableCrypt: false
+  EnableCompress: true
+
+AccessControlInfo:
+  CoreVersion: 2
+  DescVersion: 2
+  ReleaseKernelMajor: "02"
+  ReleaseKernelMinor: "33"
+  MemoryType: Application
+  ResourceLimitCategory: application
+  SystemMode: 64MB
+  SystemModeExt: @MODO_NEW@
+  CpuSpeed: @CPU_NEW@MHz
+  EnableL2Cache: @L2@
+  CanAccessCore2: false
+  IdealProcessor: 0
+  AffinityMask: 1
+  Priority: 16
+  MaxCpu: 158
+  HandleTableSize: 0x200
+  DisableDebug: true
+  EnableForceDebug: false
+  CanWriteSharedPage: false
+  CanUsePrivilegedPriority: false
+  CanUseNonAlphabetAndNumber: false
+  PermitMainFunctionArgument: false
+  CanShareDeviceMemory: false
+  RunnableOnSleep: false
+  SpecialMemoryArrange: false
+  FileSystemAccess:
+    - DirectSdmc
+  ServiceAccessControl:
+    - APT:U
+    - cfg:u
+    - dsp::DSP
+    - fs:USER
+    - gsp::Gpu
+    - hid:USER
+    - ndm:u
+    - ptm:u
+    - ptm:sysm
+    - y2r:u
+  IORegisterMapping:
+    - 1ff50000-1ff57fff
+    - 1ff70000-1ff77fff
+  MemoryMapping:
+    - 1f000000-1f5fffff:r
+  SystemCallAccess:
+    Svc01: 1
+    Svc02: 2
+    Svc03: 3
+    Svc06: 6
+    Svc08: 8
+    Svc09: 9
+    Svc10: 10
+    Svc11: 11
+    Svc12: 12
+    Svc15: 15
+    Svc17: 17
+    Svc19: 19
+    Svc20: 20
+    Svc21: 21
+    Svc22: 22
+    Svc23: 23
+    Svc24: 24
+    Svc25: 25
+    Svc26: 26
+    Svc27: 27
+    Svc28: 28
+    Svc29: 29
+    Svc30: 30
+    Svc31: 31
+    Svc32: 32
+    Svc33: 33
+    Svc34: 34
+    Svc35: 35
+    Svc36: 36
+    Svc37: 37
+    Svc39: 39
+    Svc40: 40
+    Svc41: 41
+    Svc42: 42
+    Svc43: 43
+    Svc44: 44
+    Svc45: 45
+    Svc46: 46
+    Svc47: 47
+    Svc48: 48
+    Svc49: 49
+    Svc50: 50
+    Svc53: 53
+    Svc54: 54
+    Svc55: 55
+    Svc56: 56
+    Svc57: 57
+    Svc58: 58
+    Svc59: 59
+    Svc60: 60
+    Svc61: 61
+
+SystemControlInfo:
+  SaveDataSize: 0K
+  RemasterVersion: 0
+  StackSize: 0x40000
+  Dependency:
+    ac: 0x0004013000002402
+    am: 0x0004013000001502
+    boss: 0x0004013000003402
+    camera: 0x0004013000001602
+    cecd: 0x0004013000002602
+    cfg: 0x0004013000001702
+    codec: 0x0004013000001802
+    csnd: 0x0004013000002702
+    dlp: 0x0004013000002802
+    dsp: 0x0004013000001A02
+    friends: 0x0004013000003202
+    gpio: 0x0004013000001B02
+    gsp: 0x0004013000001C02
+    hid: 0x0004013000001D02
+    http: 0x0004013000002902
+    i2c: 0x0004013000001E02
+    ir: 0x0004013000003302
+    mcu: 0x0004013000001F02
+    mic: 0x0004013000002002
+    ndm: 0x0004013000002B02
+    news: 0x0004013000003502
+    nim: 0x0004013000002C02
+    nwm: 0x0004013000002D02
+    pdn: 0x0004013000002102
+    ps: 0x0004013000003102
+    ptm: 0x0004013000002202
+    ro: 0x0004013000003702
+    socket: 0x0004013000002E02
+    spi: 0x0004013000002302
+    ssl: 0x0004013000002F02
+
+RomFs:
+  RootPath: romfs

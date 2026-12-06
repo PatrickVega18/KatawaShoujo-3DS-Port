@@ -1,0 +1,40 @@
+{
+  "repo": "https://github.com/brainphreak/clownsec-moflex-player",
+  "commit": "585802dcd83ee525ca194a810747f1d0f622c17c",
+  "files": [
+    {
+      "path": "adpcm_moflex.c",
+      "upstream_path": "decoder/adpcm_moflex.c",
+      "upstream_sha256": "0c1557e54abe0ff06b190b8bcca53e1d03849209ec8923cc76b6de04ddca4428",
+      "local_sha256": "0c1557e54abe0ff06b190b8bcca53e1d03849209ec8923cc76b6de04ddca4428"
+    },
+    {
+      "path": "adpcm_moflex.h",
+      "upstream_path": "decoder/adpcm_moflex.h",
+      "upstream_sha256": "a938d0a22a22e40aab84658e9b9958a7ac04356d3c9fc284a67385fcb59a5d47",
+      "local_sha256": "a938d0a22a22e40aab84658e9b9958a7ac04356d3c9fc284a67385fcb59a5d47"
+    },
+    {
+      "path": "moflex_demux.c",
+      "upstream_path": "decoder/moflex_demux.c",
+      "upstream_sha256": "0f8787202a267695a54e5ef0aca8e46542c1e1738444592456c9ecbea973395d",
+      "local_sha256": "ca0466b8be815389b0672da7d096e3f925e06e318887506b85dd61ec824696ea"
+    },
+    {
+      "path": "moflex_demux.h",
+      "upstream_path": "decoder/moflex_demux.h",
+      "upstream_sha256": "637de52bf86c00c7e7742281cfe5909b1ce8d4bde4a507352f21ebc6004d1a8d",
+      "local_sha256": "637de52bf86c00c7e7742281cfe5909b1ce8d4bde4a507352f21ebc6004d1a8d"
+    },
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE",
+      "upstream_sha256": "94bbccc53053821c77cfd9fe097b04701a63caff69caa14873289488e5b7e1b6",
+      "local_sha256": "94bbccc53053821c77cfd9fe097b04701a63caff69caa14873289488e5b7e1b6"
+    }
+  ],
+  "local_changes": [
+    "moflex_demux.c: inherited MSVC 64-bit file-position aliases; other included sources match upstream."
+  ],
+  "scope": "Only Moflex demux and IMA audio; the native video decoder is referenced from the local Unity installation and is not included in this directory."
+}
